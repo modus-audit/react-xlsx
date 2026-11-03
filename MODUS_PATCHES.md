@@ -1,5 +1,9 @@
 # Modus React XLSX viewer
 
+## Lazy IF engine (.42)
+
+Pins and bundles `wasm-dist-0.1.23-modus.5`, which evaluates only the selected IF branch. Blank template rows can skip arithmetic on empty text without producing a formula error. Other viewer behavior is unchanged.
+
 Based on upstream `0.16.4` (`873cd65bf3d04c4d1ff4f61263c7a2544b6571d0`) and the Modus `0.1.23-modus.4` WASM engine.
 
 Preserved behavior:
