@@ -278,14 +278,14 @@ index 0000000..49eac7a
 +  };
 +}
 diff --git a/packages/react-xlsx/package.json b/packages/react-xlsx/package.json
-index 6455584..fa23fef 100644
+index 6455584..01743b9 100644
 --- a/packages/react-xlsx/package.json
 +++ b/packages/react-xlsx/package.json
 @@ -1,6 +1,6 @@
  {
    "name": "@extend-ai/react-xlsx",
 -  "version": "0.16.4",
-+  "version": "0.16.4-modus.42",
++  "version": "0.16.4-modus.43",
    "description": "React components and hooks for viewing XLSX workbooks",
    "license": "MIT",
    "keywords": [
@@ -3391,7 +3391,7 @@ index 0a7fe04..8da6def 100644
      ? themeValue
      : typeof themeValue === "string" && themeValue.trim().length > 0
 diff --git a/packages/react-xlsx/src/controller.tsx b/packages/react-xlsx/src/controller.tsx
-index 23933bc..21cf4f3 100644
+index 23933bc..cf52232 100644
 --- a/packages/react-xlsx/src/controller.tsx
 +++ b/packages/react-xlsx/src/controller.tsx
 @@ -1,3 +1,5 @@
@@ -3472,6 +3472,15 @@ index 23933bc..21cf4f3 100644
  const DEFAULT_DEFER_LOADING_ABOVE_BYTES = 0;
  const DEFAULT_MAX_FILE_SIZE_BYTES = 25 * 1024 * 1024;
  const MAX_INTERACTIVE_WORKSHEET_XML_BYTES = 200 * 1024 * 1024;
+@@ -104,7 +128,7 @@ const MAX_INTERACTIVE_TOTAL_XML_BYTES = 256 * 1024 * 1024;
+ const EMU_PER_PIXEL = 9525;
+ const DEFAULT_ZOOM_SCALE = 100;
+ const MIN_ZOOM_SCALE = 10;
+-const MAX_ZOOM_SCALE = 400;
++const MAX_ZOOM_SCALE = 500;
+ const ZOOM_STEP = 10;
+ const DEFAULT_ZOOM_TAB_KEY = "__default__";
+ 
 @@ -369,13 +393,6 @@ export class XlsxFileSizeLimitExceededError extends Error {
  
  type HistoryEntry = SnapshotHistoryEntry | CellEditHistoryEntry | RangeEditHistoryEntry;
