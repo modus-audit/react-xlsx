@@ -1,7 +1,7 @@
 # Modus React XLSX distribution
 
-Version 0.16.4-modus.43, based on upstream 0.16.4.
+Version 0.16.4-modus.44, based on upstream 0.16.4.
 
-Source: https://github.com/modus-audit/react-xlsx/commit/6d116404d25f7d9ba3a9b4ba0765a849f938891b
+Source: https://github.com/modus-audit/react-xlsx/commit/e6847ea60e11fd37b55b579c03af0171989992f1
 
 The source repository's MODUS_PATCHES.md documents the patches, validation, and build commands. SOURCE.patch contains the complete code changes from upstream; the fork's existing workflows are retained.
