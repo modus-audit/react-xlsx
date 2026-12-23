@@ -1,20 +1,20 @@
 diff --git a/.npmrc b/.npmrc
 new file mode 100644
-index 0000000..b6f27f1
+index 00000000..b6f27f13
 --- /dev/null
 +++ b/.npmrc
 @@ -0,0 +1 @@
 +engine-strict=true
 diff --git a/.nvmrc b/.nvmrc
 new file mode 100644
-index 0000000..ce62013
+index 00000000..ce62013c
 --- /dev/null
 +++ b/.nvmrc
 @@ -0,0 +1 @@
 +24.22.1
 diff --git a/MODUS_PATCHES.md b/MODUS_PATCHES.md
 new file mode 100644
-index 0000000..b74466a
+index 00000000..b74466a7
 --- /dev/null
 +++ b/MODUS_PATCHES.md
 @@ -0,0 +1,123 @@
@@ -142,7 +142,7 @@ index 0000000..b74466a
 +
 +The guarded `setCellValue` interface accepts `XlsxCellValue` (text, number or boolean). Text entry keeps Excel-style parsing unless literal; typed scalars pass through unchanged. Dropdown choices no longer round-trip through display strings, which changed a numeric choice such as `1e-7` into text. The existing application browser regression checks numeric type before and after original-package save/reopen. Resolution, menu behavior, edit guards, recalculation and history keep their current ownership; no new write path or resolver abstraction is added.
 diff --git a/apps/playground/src/App.tsx b/apps/playground/src/App.tsx
-index 924aba4..25f14a5 100644
+index 924aba41..25f14a5e 100644
 --- a/apps/playground/src/App.tsx
 +++ b/apps/playground/src/App.tsx
 @@ -848,7 +848,7 @@ function WorkbookToolbar({
@@ -164,7 +164,7 @@ index 924aba4..25f14a5 100644
                    Recalc
                  </Button>
 diff --git a/package.json b/package.json
-index 37c0c83..2e92153 100644
+index 37c0c83e..2e92153e 100644
 --- a/package.json
 +++ b/package.json
 @@ -20,5 +20,15 @@
@@ -185,7 +185,7 @@ index 37c0c83..2e92153 100644
  }
 diff --git a/packages/react-xlsx/build/atlas-json.test.ts b/packages/react-xlsx/build/atlas-json.test.ts
 new file mode 100644
-index 0000000..a11eaa6
+index 00000000..a11eaa61
 --- /dev/null
 +++ b/packages/react-xlsx/build/atlas-json.test.ts
 @@ -0,0 +1,65 @@
@@ -256,7 +256,7 @@ index 0000000..a11eaa6
 +});
 diff --git a/packages/react-xlsx/build/atlas-json.ts b/packages/react-xlsx/build/atlas-json.ts
 new file mode 100644
-index 0000000..49eac7a
+index 00000000..49eac7a3
 --- /dev/null
 +++ b/packages/react-xlsx/build/atlas-json.ts
 @@ -0,0 +1,17 @@
@@ -278,14 +278,14 @@ index 0000000..49eac7a
 +  };
 +}
 diff --git a/packages/react-xlsx/package.json b/packages/react-xlsx/package.json
-index 6455584..87cd82b 100644
+index 64555845..08c773b3 100644
 --- a/packages/react-xlsx/package.json
 +++ b/packages/react-xlsx/package.json
 @@ -1,6 +1,6 @@
  {
    "name": "@extend-ai/react-xlsx",
 -  "version": "0.16.4",
-+  "version": "0.16.4-modus.44",
++  "version": "0.16.4-modus.46",
    "description": "React components and hooks for viewing XLSX workbooks",
    "license": "MIT",
    "keywords": [
@@ -294,7 +294,7 @@ index 6455584..87cd82b 100644
    },
    "dependencies": {
 -    "@dukelib/sheets-wasm": "0.1.23",
-+    "@dukelib/sheets-wasm": "https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.6.tar.gz",
++    "@dukelib/sheets-wasm": "https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.7.tar.gz",
      "@tanstack/react-virtual": "^3.13.12",
      "d3-geo": "^3.1.1",
      "d3-hierarchy": "^3.1.2",
@@ -309,7 +309,7 @@ index 6455584..87cd82b 100644
    },
 diff --git a/packages/react-xlsx/src/FormulaErrorPopover.tsx b/packages/react-xlsx/src/FormulaErrorPopover.tsx
 new file mode 100644
-index 0000000..d34add8
+index 00000000..d34add8d
 --- /dev/null
 +++ b/packages/react-xlsx/src/FormulaErrorPopover.tsx
 @@ -0,0 +1,35 @@
@@ -350,7 +350,7 @@ index 0000000..d34add8
 +}
 diff --git a/packages/react-xlsx/src/ValidationDropdown.tsx b/packages/react-xlsx/src/ValidationDropdown.tsx
 new file mode 100644
-index 0000000..5a4959a
+index 00000000..5a4959af
 --- /dev/null
 +++ b/packages/react-xlsx/src/ValidationDropdown.tsx
 @@ -0,0 +1,121 @@
@@ -476,7 +476,7 @@ index 0000000..5a4959a
 +  </>;
 +});
 diff --git a/packages/react-xlsx/src/XlsxViewer.tsx b/packages/react-xlsx/src/XlsxViewer.tsx
-index 20d313c..c36bd9a 100644
+index 20d313c3..c36bd9a9 100644
 --- a/packages/react-xlsx/src/XlsxViewer.tsx
 +++ b/packages/react-xlsx/src/XlsxViewer.tsx
 @@ -1,3 +1,8 @@
@@ -2500,7 +2500,7 @@ index 20d313c..c36bd9a 100644
  
 diff --git a/packages/react-xlsx/src/auto-fit.test.ts b/packages/react-xlsx/src/auto-fit.test.ts
 new file mode 100644
-index 0000000..ce96c91
+index 00000000..ce96c912
 --- /dev/null
 +++ b/packages/react-xlsx/src/auto-fit.test.ts
 @@ -0,0 +1,68 @@
@@ -2574,7 +2574,7 @@ index 0000000..ce96c91
 +});
 diff --git a/packages/react-xlsx/src/auto-fit.ts b/packages/react-xlsx/src/auto-fit.ts
 new file mode 100644
-index 0000000..c0196d3
+index 00000000..c0196d32
 --- /dev/null
 +++ b/packages/react-xlsx/src/auto-fit.ts
 @@ -0,0 +1,177 @@
@@ -2757,7 +2757,7 @@ index 0000000..c0196d3
 +}
 diff --git a/packages/react-xlsx/src/calculation-diagnostics.ts b/packages/react-xlsx/src/calculation-diagnostics.ts
 new file mode 100644
-index 0000000..d767dd7
+index 00000000..d767dd78
 --- /dev/null
 +++ b/packages/react-xlsx/src/calculation-diagnostics.ts
 @@ -0,0 +1,135 @@
@@ -2898,7 +2898,7 @@ index 0000000..d767dd7
 +}
 diff --git a/packages/react-xlsx/src/clipboard-cells.test.ts b/packages/react-xlsx/src/clipboard-cells.test.ts
 new file mode 100644
-index 0000000..5241e40
+index 00000000..5241e40f
 --- /dev/null
 +++ b/packages/react-xlsx/src/clipboard-cells.test.ts
 @@ -0,0 +1,129 @@
@@ -3033,7 +3033,7 @@ index 0000000..5241e40
 +});
 diff --git a/packages/react-xlsx/src/clipboard-cells.ts b/packages/react-xlsx/src/clipboard-cells.ts
 new file mode 100644
-index 0000000..bd96b92
+index 00000000..bd96b92a
 --- /dev/null
 +++ b/packages/react-xlsx/src/clipboard-cells.ts
 @@ -0,0 +1,140 @@
@@ -3179,7 +3179,7 @@ index 0000000..bd96b92
 +}
 diff --git a/packages/react-xlsx/src/clipboard-memory.test.ts b/packages/react-xlsx/src/clipboard-memory.test.ts
 new file mode 100644
-index 0000000..d922ee3
+index 00000000..d922ee34
 --- /dev/null
 +++ b/packages/react-xlsx/src/clipboard-memory.test.ts
 @@ -0,0 +1,54 @@
@@ -3239,7 +3239,7 @@ index 0000000..d922ee3
 +});
 diff --git a/packages/react-xlsx/src/clipboard-memory.ts b/packages/react-xlsx/src/clipboard-memory.ts
 new file mode 100644
-index 0000000..da8f9e8
+index 00000000..da8f9e8b
 --- /dev/null
 +++ b/packages/react-xlsx/src/clipboard-memory.ts
 @@ -0,0 +1,90 @@
@@ -3335,7 +3335,7 @@ index 0000000..da8f9e8
 +}
 diff --git a/packages/react-xlsx/src/colors.test.ts b/packages/react-xlsx/src/colors.test.ts
 new file mode 100644
-index 0000000..db97625
+index 00000000..db976255
 --- /dev/null
 +++ b/packages/react-xlsx/src/colors.test.ts
 @@ -0,0 +1,38 @@
@@ -3378,7 +3378,7 @@ index 0000000..db97625
 +  }
 +});
 diff --git a/packages/react-xlsx/src/colors.ts b/packages/react-xlsx/src/colors.ts
-index 0a7fe04..8da6def 100644
+index 0a7fe041..8da6def3 100644
 --- a/packages/react-xlsx/src/colors.ts
 +++ b/packages/react-xlsx/src/colors.ts
 @@ -128,7 +128,7 @@ export function resolveWorkbookColor(
@@ -3391,7 +3391,7 @@ index 0a7fe04..8da6def 100644
      ? themeValue
      : typeof themeValue === "string" && themeValue.trim().length > 0
 diff --git a/packages/react-xlsx/src/controller.tsx b/packages/react-xlsx/src/controller.tsx
-index 23933bc..cf52232 100644
+index 23933bc3..cf522322 100644
 --- a/packages/react-xlsx/src/controller.tsx
 +++ b/packages/react-xlsx/src/controller.tsx
 @@ -1,3 +1,5 @@
@@ -5488,7 +5488,7 @@ index 23933bc..cf52232 100644
        setSelectedCellFormula,
 diff --git a/packages/react-xlsx/src/data-navigation.test.ts b/packages/react-xlsx/src/data-navigation.test.ts
 new file mode 100644
-index 0000000..91667d2
+index 00000000..91667d26
 --- /dev/null
 +++ b/packages/react-xlsx/src/data-navigation.test.ts
 @@ -0,0 +1,29 @@
@@ -5523,7 +5523,7 @@ index 0000000..91667d2
 +}
 diff --git a/packages/react-xlsx/src/data-navigation.ts b/packages/react-xlsx/src/data-navigation.ts
 new file mode 100644
-index 0000000..7896efb
+index 00000000..7896efbd
 --- /dev/null
 +++ b/packages/react-xlsx/src/data-navigation.ts
 @@ -0,0 +1,55 @@
@@ -5584,7 +5584,7 @@ index 0000000..7896efb
 +}
 diff --git a/packages/react-xlsx/src/edit-guard.test.ts b/packages/react-xlsx/src/edit-guard.test.ts
 new file mode 100644
-index 0000000..a81e7f3
+index 00000000..a81e7f31
 --- /dev/null
 +++ b/packages/react-xlsx/src/edit-guard.test.ts
 @@ -0,0 +1,75 @@
@@ -5665,7 +5665,7 @@ index 0000000..a81e7f3
 +});
 diff --git a/packages/react-xlsx/src/edit-guard.ts b/packages/react-xlsx/src/edit-guard.ts
 new file mode 100644
-index 0000000..0e9ed9f
+index 00000000..0e9ed9f8
 --- /dev/null
 +++ b/packages/react-xlsx/src/edit-guard.ts
 @@ -0,0 +1,154 @@
@@ -5825,7 +5825,7 @@ index 0000000..0e9ed9f
 +}
 diff --git a/packages/react-xlsx/src/external-fn.ts b/packages/react-xlsx/src/external-fn.ts
 new file mode 100644
-index 0000000..17c353f
+index 00000000..17c353f4
 --- /dev/null
 +++ b/packages/react-xlsx/src/external-fn.ts
 @@ -0,0 +1,32 @@
@@ -5863,7 +5863,7 @@ index 0000000..17c353f
 +}
 diff --git a/packages/react-xlsx/src/external-values.test.ts b/packages/react-xlsx/src/external-values.test.ts
 new file mode 100644
-index 0000000..c9ee2f6
+index 00000000..c9ee2f6c
 --- /dev/null
 +++ b/packages/react-xlsx/src/external-values.test.ts
 @@ -0,0 +1,19 @@
@@ -5888,7 +5888,7 @@ index 0000000..c9ee2f6
 +});
 diff --git a/packages/react-xlsx/src/external-values.ts b/packages/react-xlsx/src/external-values.ts
 new file mode 100644
-index 0000000..0cb2552
+index 00000000..0cb2552a
 --- /dev/null
 +++ b/packages/react-xlsx/src/external-values.ts
 @@ -0,0 +1,28 @@
@@ -5922,7 +5922,7 @@ index 0000000..0cb2552
 +}
 diff --git a/packages/react-xlsx/src/formula-copy.test.ts b/packages/react-xlsx/src/formula-copy.test.ts
 new file mode 100644
-index 0000000..6b09c17
+index 00000000..6b09c17c
 --- /dev/null
 +++ b/packages/react-xlsx/src/formula-copy.test.ts
 @@ -0,0 +1,26 @@
@@ -5954,7 +5954,7 @@ index 0000000..6b09c17
 +});
 diff --git a/packages/react-xlsx/src/formula-copy.ts b/packages/react-xlsx/src/formula-copy.ts
 new file mode 100644
-index 0000000..b68e6cb
+index 00000000..b68e6cba
 --- /dev/null
 +++ b/packages/react-xlsx/src/formula-copy.ts
 @@ -0,0 +1,105 @@
@@ -6065,7 +6065,7 @@ index 0000000..b68e6cb
 +}
 diff --git a/packages/react-xlsx/src/formula-error.ts b/packages/react-xlsx/src/formula-error.ts
 new file mode 100644
-index 0000000..7a6d358
+index 00000000..7a6d3581
 --- /dev/null
 +++ b/packages/react-xlsx/src/formula-error.ts
 @@ -0,0 +1,15 @@
@@ -6085,7 +6085,7 @@ index 0000000..7a6d358
 +  return Object.hasOwn(descriptions, error) ? descriptions[error] : "This formula could not be calculated.";
 +}
 diff --git a/packages/react-xlsx/src/images.ts b/packages/react-xlsx/src/images.ts
-index 3dddc86..0c81a01 100644
+index 3dddc869..0c81a012 100644
 --- a/packages/react-xlsx/src/images.ts
 +++ b/packages/react-xlsx/src/images.ts
 @@ -48,7 +48,7 @@ const DEFAULT_COLUMN_CHARACTER_WIDTH_PX = 7;
@@ -6131,7 +6131,7 @@ index 3dddc86..0c81a01 100644
      cachedFormulaValues,
      columnWidthCharacterWidthPx,
 diff --git a/packages/react-xlsx/src/index.ts b/packages/react-xlsx/src/index.ts
-index f1d5da5..65afc44 100644
+index f1d5da52..65afc448 100644
 --- a/packages/react-xlsx/src/index.ts
 +++ b/packages/react-xlsx/src/index.ts
 @@ -1,5 +1,8 @@
@@ -6161,7 +6161,7 @@ index f1d5da5..65afc44 100644
 +export { mergesTouching } from "./merge-regions";
 diff --git a/packages/react-xlsx/src/load-mode.test.ts b/packages/react-xlsx/src/load-mode.test.ts
 new file mode 100644
-index 0000000..b71a629
+index 00000000..b71a6298
 --- /dev/null
 +++ b/packages/react-xlsx/src/load-mode.test.ts
 @@ -0,0 +1,16 @@
@@ -6183,7 +6183,7 @@ index 0000000..b71a629
 +});
 diff --git a/packages/react-xlsx/src/load-mode.ts b/packages/react-xlsx/src/load-mode.ts
 new file mode 100644
-index 0000000..c264200
+index 00000000..c2642002
 --- /dev/null
 +++ b/packages/react-xlsx/src/load-mode.ts
 @@ -0,0 +1,10 @@
@@ -6199,7 +6199,7 @@ index 0000000..c264200
 +}
 diff --git a/packages/react-xlsx/src/merge-regions.test.ts b/packages/react-xlsx/src/merge-regions.test.ts
 new file mode 100644
-index 0000000..19d4108
+index 00000000..19d41083
 --- /dev/null
 +++ b/packages/react-xlsx/src/merge-regions.test.ts
 @@ -0,0 +1,35 @@
@@ -6240,7 +6240,7 @@ index 0000000..19d4108
 +});
 diff --git a/packages/react-xlsx/src/merge-regions.ts b/packages/react-xlsx/src/merge-regions.ts
 new file mode 100644
-index 0000000..e1fd55d
+index 00000000..e1fd55d7
 --- /dev/null
 +++ b/packages/react-xlsx/src/merge-regions.ts
 @@ -0,0 +1,55 @@
@@ -6301,7 +6301,7 @@ index 0000000..e1fd55d
 +}
 diff --git a/packages/react-xlsx/src/resize-hit-slop.test.ts b/packages/react-xlsx/src/resize-hit-slop.test.ts
 new file mode 100644
-index 0000000..e0dec49
+index 00000000..e0dec490
 --- /dev/null
 +++ b/packages/react-xlsx/src/resize-hit-slop.test.ts
 @@ -0,0 +1,13 @@
@@ -6320,7 +6320,7 @@ index 0000000..e0dec49
 +});
 diff --git a/packages/react-xlsx/src/resize-hit-slop.ts b/packages/react-xlsx/src/resize-hit-slop.ts
 new file mode 100644
-index 0000000..2b49b81
+index 00000000..2b49b811
 --- /dev/null
 +++ b/packages/react-xlsx/src/resize-hit-slop.ts
 @@ -0,0 +1,9 @@
@@ -6335,7 +6335,7 @@ index 0000000..2b49b81
 +}
 diff --git a/packages/react-xlsx/src/safe-calculate.test.ts b/packages/react-xlsx/src/safe-calculate.test.ts
 new file mode 100644
-index 0000000..603aaf3
+index 00000000..603aaf33
 --- /dev/null
 +++ b/packages/react-xlsx/src/safe-calculate.test.ts
 @@ -0,0 +1,300 @@
@@ -6640,7 +6640,7 @@ index 0000000..603aaf3
 +  source.free();
 +});
 diff --git a/packages/react-xlsx/src/safe-calculate.ts b/packages/react-xlsx/src/safe-calculate.ts
-index 76df88d..d197313 100644
+index 76df88d0..d1973136 100644
 --- a/packages/react-xlsx/src/safe-calculate.ts
 +++ b/packages/react-xlsx/src/safe-calculate.ts
 @@ -1,6 +1,11 @@
@@ -6724,7 +6724,7 @@ index 76df88d..d197313 100644
  }
 diff --git a/packages/react-xlsx/src/source-formula-inventory.ts b/packages/react-xlsx/src/source-formula-inventory.ts
 new file mode 100644
-index 0000000..9d639ef
+index 00000000..9d639ef5
 --- /dev/null
 +++ b/packages/react-xlsx/src/source-formula-inventory.ts
 @@ -0,0 +1,99 @@
@@ -6828,7 +6828,7 @@ index 0000000..9d639ef
 +  }
 +}
 diff --git a/packages/react-xlsx/src/types.ts b/packages/react-xlsx/src/types.ts
-index 16b5350..e14dcf8 100644
+index 16b5350c..e14dcf81 100644
 --- a/packages/react-xlsx/src/types.ts
 +++ b/packages/react-xlsx/src/types.ts
 @@ -1,6 +1,11 @@
@@ -7086,7 +7086,7 @@ index 16b5350..e14dcf8 100644
    /** Text color used for row-number and column-letter headers. */
 diff --git a/packages/react-xlsx/src/validation-list.ts b/packages/react-xlsx/src/validation-list.ts
 new file mode 100644
-index 0000000..ce4cc91
+index 00000000..ce4cc915
 --- /dev/null
 +++ b/packages/react-xlsx/src/validation-list.ts
 @@ -0,0 +1,45 @@
@@ -7137,7 +7137,7 @@ index 0000000..ce4cc91
 +}
 diff --git a/packages/react-xlsx/src/visible-axis.test.ts b/packages/react-xlsx/src/visible-axis.test.ts
 new file mode 100644
-index 0000000..d33dbae
+index 00000000..d33dbae3
 --- /dev/null
 +++ b/packages/react-xlsx/src/visible-axis.test.ts
 @@ -0,0 +1,18 @@
@@ -7161,7 +7161,7 @@ index 0000000..d33dbae
 +
 diff --git a/packages/react-xlsx/src/visible-axis.ts b/packages/react-xlsx/src/visible-axis.ts
 new file mode 100644
-index 0000000..e613caa
+index 00000000..e613caa9
 --- /dev/null
 +++ b/packages/react-xlsx/src/visible-axis.ts
 @@ -0,0 +1,20 @@
@@ -7186,7 +7186,7 @@ index 0000000..e613caa
 +}
 +
 diff --git a/packages/react-xlsx/src/worker-client.ts b/packages/react-xlsx/src/worker-client.ts
-index 0a6a9c7..489c816 100644
+index 0a6a9c70..489c8164 100644
 --- a/packages/react-xlsx/src/worker-client.ts
 +++ b/packages/react-xlsx/src/worker-client.ts
 @@ -1,3 +1,7 @@
@@ -7333,7 +7333,7 @@ index 0a6a9c7..489c816 100644
      return this.request<unknown[] | null>({
        id: 0,
 diff --git a/packages/react-xlsx/src/xlsx-worker.ts b/packages/react-xlsx/src/xlsx-worker.ts
-index 8857fde..438e207 100644
+index 8857fdea..438e207d 100644
 --- a/packages/react-xlsx/src/xlsx-worker.ts
 +++ b/packages/react-xlsx/src/xlsx-worker.ts
 @@ -1,3 +1,5 @@
@@ -7666,7 +7666,7 @@ index 8857fde..438e207 100644
        if (!workbook) {
          return null;
 diff --git a/packages/react-xlsx/tsconfig.json b/packages/react-xlsx/tsconfig.json
-index d0b8519..ca35116 100644
+index d0b8519f..ca351161 100644
 --- a/packages/react-xlsx/tsconfig.json
 +++ b/packages/react-xlsx/tsconfig.json
 @@ -3,5 +3,5 @@
@@ -7677,7 +7677,7 @@ index d0b8519..ca35116 100644
 +  "include": ["src", "build", "tsup.config.ts"]
  }
 diff --git a/packages/react-xlsx/tsup.config.ts b/packages/react-xlsx/tsup.config.ts
-index ba00fed..73fefaa 100644
+index ba00fed1..73fefaa0 100644
 --- a/packages/react-xlsx/tsup.config.ts
 +++ b/packages/react-xlsx/tsup.config.ts
 @@ -1,4 +1,5 @@
@@ -7703,7 +7703,7 @@ index ba00fed..73fefaa 100644
      format: ["esm"],
      noExternal,
 diff --git a/pnpm-lock.yaml b/pnpm-lock.yaml
-index 079eafc..adc8996 100644
+index 079eafc9..cffb8496 100644
 --- a/pnpm-lock.yaml
 +++ b/pnpm-lock.yaml
 @@ -136,8 +136,8 @@ importers:
@@ -7712,8 +7712,8 @@ index 079eafc..adc8996 100644
        '@dukelib/sheets-wasm':
 -        specifier: 0.1.23
 -        version: 0.1.23
-+        specifier: https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.6.tar.gz
-+        version: https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.6.tar.gz
++        specifier: https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.7.tar.gz
++        version: https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.7.tar.gz
        '@tanstack/react-virtual':
          specifier: ^3.13.12
          version: 3.13.23(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -7723,9 +7723,9 @@ index 079eafc..adc8996 100644
  
 -  '@dukelib/sheets-wasm@0.1.23':
 -    resolution: {integrity: sha512-E/vHXR2I/EodNCpyVcFq0p8/u5qxmKxatUZvB7bsFfghUPQ2GMxg81MBFjOEQtLKXnzR7xjXOyzPzBTLbv2e1g==}
-+  '@dukelib/sheets-wasm@https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.6.tar.gz':
-+    resolution: {tarball: https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.6.tar.gz}
-+    version: 0.1.23-modus.6
++  '@dukelib/sheets-wasm@https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.7.tar.gz':
++    resolution: {tarball: https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.7.tar.gz}
++    version: 0.1.23-modus.7
  
    '@ecies/ciphers@0.2.6':
      resolution: {integrity: sha512-patgsRPKGkhhoBjETV4XxD0En4ui5fbX0hzayqI3M8tvNMGUoUvmyYAIWwlxBc1KX5cturfqByYdj5bYGRpN9g==}
@@ -7734,13 +7734,13 @@ index 079eafc..adc8996 100644
        which: 4.0.0
  
 -  '@dukelib/sheets-wasm@0.1.23': {}
-+  '@dukelib/sheets-wasm@https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.6.tar.gz': {}
++  '@dukelib/sheets-wasm@https://github.com/modus-audit/duke-sheets/archive/refs/tags/wasm-dist-0.1.23-modus.7.tar.gz': {}
  
    '@ecies/ciphers@0.2.6(@noble/ciphers@1.3.0)':
      dependencies:
 diff --git a/scripts/package-modus.mjs b/scripts/package-modus.mjs
 new file mode 100644
-index 0000000..9cff23c
+index 00000000..9cff23cd
 --- /dev/null
 +++ b/scripts/package-modus.mjs
 @@ -0,0 +1,29 @@
